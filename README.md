@@ -1,3 +1,5 @@
+
+
 # 🚀 Markora - Next-Generation Cross-Platform Markdown Editor
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.32.1-blue?logo=flutter)](https://flutter.dev)
@@ -214,8 +216,8 @@ These optimizations make Markora capable of handling extremely large documents (
 
 1. **Clone the project**
 ```bash
-git clone https://github.com/your-org/markora.git
-cd markora
+git clone https://github.com/BinaryRisker/Markora.git
+cd Markora
 ```
 
 2. **Install dependencies**
